@@ -1,0 +1,21 @@
+package-lock.json
+  s_aa895458801228::t_a1720609aa30eb 1397
+packages/runtime/package.json
+  s_aa895458801228::t_610df472f952ae 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "44c227550827c37836c18dc51d23459ca8a7ceb9",
+  "prompts": {},
+  "sessions": {
+    "s_aa895458801228": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230ad-6936-7cf0-9adb-6ae15218fd8a",
+        "model": "unknown"
+      },
+      "human_author": "Igor <hirzhek@gmail.com>"
+    }
+  }
+}
