@@ -1,6 +1,6 @@
 {
   "name": "@cartodex/runtime",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Deterministic scanner runtime for Cartodex.",
   "license": "MIT",
   "author": "Igor TT",
@@ -45,12 +45,12 @@
   },
   "dependencies": {
     "js-tiktoken": "1.0.21",
-    "minimatch": "10.2.5"
+    "minimatch": "11.0.1"
   },
   "devDependencies": {
     "@types/node": "24.13.2",
     "typescript": "5.9.3",
-    "vitest": "3.2.6"
+    "vitest": "4.1.12"
   },
   "packageManager": "npm@11.12.1",
   "engines": {
