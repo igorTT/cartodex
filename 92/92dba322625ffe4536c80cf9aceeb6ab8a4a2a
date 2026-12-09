@@ -1,0 +1,21 @@
+package-lock.json
+  s_aa895458801228::t_2b21e2fb91c22c 938-940,943,947,1401
+packages/runtime/package.json
+  s_aa895458801228::t_732a2ec1d870f9 48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9292dba322625ffe4536c80cf9aceeb6ab8a4a2a",
+  "prompts": {},
+  "sessions": {
+    "s_aa895458801228": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a230ad-6936-7cf0-9adb-6ae15218fd8a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Igor <hirzhek@gmail.com>"
+    }
+  }
+}
